@@ -35,6 +35,11 @@
 
 ---
 
+## Current State
+[1-2 sentences: what state is the project in right now. What works, what's broken, what's in progress.]
+
+---
+
 ## What's next (prioritized)
 - [ ] Pending task 1 (most important first)
 - [ ] Pending task 2
