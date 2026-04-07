@@ -1,0 +1,21 @@
+{
+  "_comment": "Benchmarks de tiempos de proceso. Claude los usa para dar estimaciones precisas antes de operaciones largas. Completar a medida que se midan ejecuciones reales.",
+  "_instructions": "Dos formatos soportados: basado en tasa ({ 'rate': N, 'unit': 'items/sec', 'last_measured': 'YYYY-MM-DD' }) o basado en duración ({ 'avg_seconds': N, 'last_measured': 'YYYY-MM-DD' }). Eliminar las claves _comment e _instructions al desplegar.",
+  "_examples": {
+    "vm_deploy": {
+      "avg_seconds": 180,
+      "last_measured": "YYYY-MM-DD",
+      "_note": "Reemplazar con el promedio medido"
+    },
+    "file_sync": {
+      "rate": 45,
+      "unit": "files/sec",
+      "last_measured": "YYYY-MM-DD",
+      "_note": "Reemplazar con la tasa medida"
+    },
+    "db_backup": {
+      "avg_seconds": 30,
+      "last_measured": "YYYY-MM-DD"
+    }
+  }
+}
