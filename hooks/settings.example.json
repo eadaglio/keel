@@ -1,0 +1,47 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python /ABSOLUTE/PATH/TO/hooks/pre_bash_file_safety.py",
+            "if": "Bash(rm *|del *|move *|rmdir *|mv *)",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "command": "python /ABSOLUTE/PATH/TO/hooks/pre_bash_output_limiter.py",
+            "if": "Bash(git log*|git diff*|find *|grep -r*|ls -R*)",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python /ABSOLUTE/PATH/TO/hooks/post_edit_syntax_check.py",
+            "if": "Edit(*.py)|Write(*.py)",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python /ABSOLUTE/PATH/TO/hooks/session_start_context.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
