@@ -35,6 +35,11 @@
 
 ---
 
+## Estado actual
+[1-2 oraciones: en qué estado está el proyecto ahora mismo. Qué funciona, qué está roto, qué está en progreso.]
+
+---
+
 ## Qué sigue (priorizado)
 - [ ] Tarea pendiente 1 (la más importante primero)
 - [ ] Tarea pendiente 2
