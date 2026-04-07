@@ -1,0 +1,21 @@
+{
+  "_comment": "Process timing benchmarks. Claude uses these to give accurate time estimates before long operations. Fill in as you measure real runs.",
+  "_instructions": "Two formats supported: rate-based ({ 'rate': N, 'unit': 'items/sec', 'last_measured': 'YYYY-MM-DD' }) or duration-based ({ 'avg_seconds': N, 'last_measured': 'YYYY-MM-DD' }). Remove _comment and _instructions keys when deploying.",
+  "_examples": {
+    "vm_deploy": {
+      "avg_seconds": 180,
+      "last_measured": "YYYY-MM-DD",
+      "_note": "Replace with your measured average"
+    },
+    "file_sync": {
+      "rate": 45,
+      "unit": "files/sec",
+      "last_measured": "YYYY-MM-DD",
+      "_note": "Replace with your measured rate"
+    },
+    "db_backup": {
+      "avg_seconds": 30,
+      "last_measured": "YYYY-MM-DD"
+    }
+  }
+}
